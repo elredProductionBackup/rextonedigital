@@ -1,81 +1,43 @@
-'use client'
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-// Swap 'Playfair Display' for whatever serif you load via next/font
-const SERIF = "'Playfair Display', 'Mencken Std', Georgia, 'Times New Roman', serif";
-
-type NetworkCard = {
+type BannerFrame = {
   id: string;
   label: string;
   href: string;
-  /** Theme used while there is no photo (or before it loads). A loaded photo always switches to the dark look. */
+  /** 'light' = white banner (dark arrow), 'dark' = photo banner (white arrow) */
   theme: 'light' | 'dark';
-  /** Optional photo. The gradient shows until it finishes loading, then the photo fades in. */
-  bgImage?: string;
-  background: string;
-  /** Laid over the photo once it has loaded */
-  imageOverlay: string;
-  hoverGlow: string;
-  borderColor: string;
-  dotColor?: string;
-  logo: React.ReactNode;
-  headline: string;
-  tagline?: React.ReactNode;
+  /** Logo shown top-left on the banner. Leave out if the artwork already carries it. */
+  logo?: React.ReactNode;
+  desktop: { src: string; width: number; height: number };
+  mobile: { src: string; width: number; height: number };
 };
 
-const CARDS: NetworkCard[] = [
+const BANNER_FRAMES: BannerFrame[] = [
   {
     id: 'prive',
     label: 'Privé',
     href: 'https://theprive.network',
-    theme: 'light',
-    bgImage: '/asset/prive-banner1.webp',
-    background: [
-      // pearl light pouring in from the top-left
-      'radial-gradient(70% 85% at 0% 0%, rgba(255, 253, 246, 0.95) 0%, rgba(255, 253, 246, 0) 60%)',
-      // silk sheen band running across the card
-      'linear-gradient(115deg, rgba(255, 255, 255, 0) 34%, rgba(255, 255, 255, 0.38) 47%, rgba(255, 255, 255, 0) 60%)',
-      // warm honey-gold pooling bottom-right
-      'radial-gradient(80% 95% at 100% 100%, rgba(222, 172, 82, 0.55) 0%, rgba(222, 172, 82, 0) 65%)',
-      // deeper gold core
-      'radial-gradient(40% 50% at 92% 96%, rgba(196, 142, 52, 0.35) 0%, rgba(196, 142, 52, 0) 70%)',
-      // champagne base
-      'linear-gradient(160deg, #fcf7ea 0%, #f5e7c4 48%, #ebd29a 100%)',
-    ].join(','),
-    imageOverlay: 'linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1))',
-    hoverGlow: 'radial-gradient(55% 65% at 85% 90%, rgba(255, 210, 120, 0.3) 0%, rgba(255, 210, 120, 0) 70%)',
-    borderColor: 'rgba(205, 165, 85, 0.55)',
-    dotColor: 'rgba(150, 108, 32, 0.14)',
+    theme: 'dark',
     logo: (
       <Image
-        src="/prive.svg"
-        alt="Privé"
-        width={500}
-        height={500}
-        className="object-contain object-left w-auto h-auto max-w-[100px] md:max-w-[220px]"
+      src="/prive.svg"
+      alt="Privé"
+      width={500}
+      height={500}
+      className="object-contain object-left w-auto h-auto max-w-[100px] md:max-w-[220px]"
       />
     ),
-    headline: '',
+    desktop: { src: '/asset/frames/prive-desktop.webp', width: 2160, height: 920 },
+    mobile: { src: '/asset/frames/prive-mobile.webp', width: 670, height: 700 },
   },
   {
     id: 'tpn',
     label: 'The Professionals Network',
     href: 'http://theprofessionals.network/',
-   theme: 'dark',
-    bgImage: '/asset/tpn-banner.webp',
-    background: [
-      'radial-gradient(75% 95% at 100% 100%, rgba(150, 18, 30, 0.6) 0%, rgba(150, 18, 30, 0) 65%)',
-      'radial-gradient(45% 55% at 88% 96%, rgba(192, 24, 35, 0.35) 0%, rgba(192, 24, 35, 0) 70%)',
-      'radial-gradient(60% 70% at 0% 0%, rgba(40, 38, 46, 0.6) 0%, rgba(40, 38, 46, 0) 70%)',
-      'linear-gradient(160deg, #141317 0%, #17141a 48%, #22121a 100%)',
-    ].join(','),
-    imageOverlay: '',
-    hoverGlow: 'radial-gradient(55% 65% at 85% 90%, rgba(192, 24, 35, 0.3) 0%, rgba(192, 24, 35, 0) 70%)',
-    borderColor: 'rgba(120, 40, 48, 0.55)',
-    dotColor: 'rgba(255, 255, 255, 0.09)',
-    logo: (
+    theme: 'light',
+   logo: (
       <Image
         src="/tpn-logo.svg"
         alt="The Professionals Network"
@@ -84,114 +46,59 @@ const CARDS: NetworkCard[] = [
         className="object-contain object-left w-auto h-auto max-w-[170px] md:max-w-[220px]"
       />
     ),
-    headline: '',
-    tagline: (
-      <div className="flex flex-wrap items-center justify-center gap-2 md:gap-3 font-inter text-[14px] md:text-[24px] leading-none tracking-[-0.4px]">
-        {/* <span className="whitespace-nowrap text-white/90">Learn. Stay ahead.</span>
-        <span className="whitespace-nowrap bg-[#C01823] text-white font-semibold px-2 md:px-3 py-1 md:py-1.5">
-          Actionable intelligence
-        </span> */}
-      </div>
-    ),
-  },
+    desktop: { src: '/asset/frames/tpn-desktop.webp', width: 2160, height: 920 },
+    mobile: { src: '/asset/frames/tpn-mobile.webp', width: 670, height: 700 },
+  }
 ];
 
-const NetworkCardView = ({ card }: { card: NetworkCard }) => {
-  const [imgLoaded, setImgLoaded] = useState(false);
-  const showPhoto = Boolean(card.bgImage) && imgLoaded;
-  // Light look only while the gradient is what you see
-  const light = card.theme === 'light' && !showPhoto;
+const BannerFrameView = ({ frame }: { frame: BannerFrame }) => {
+  const light = frame.theme === 'light';
 
   return (
     <Link
-      href={card.href}
+      href={frame.href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Open ${card.label} in a new tab`}
-      className={`nc-card ${light ? 'nc-card--light' : ''} group relative isolate block w-full overflow-hidden rounded-[24px] md:rounded-[28px] min-h-[340px] md:min-h-[420px] outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${light ? 'focus-visible:ring-[#8f6420]' : 'focus-visible:ring-white/80'}`}
-      style={{ border: `1px solid ${card.borderColor}` }}
+      aria-label={`Open ${frame.label} in a new tab`}
+      className="bf-frame group relative block w-full rounded-[24px] md:rounded-[28px] outline-none focus-visible:ring-2 focus-visible:ring-[#C01823] focus-visible:ring-offset-2"
     >
-      {/* Background stack (bottom to top) */}
-      <div aria-hidden className="absolute inset-0 -z-10">
-        {/* 1. Gradient: always there, so it shows while the photo loads or if it fails */}
-        <div className="absolute inset-0" style={{ backgroundImage: card.background }} />
+      {/* Mobile */}
+      <Image
+        src={frame.mobile.src}
+        alt={frame.label}
+        width={frame.mobile.width}
+        height={frame.mobile.height}
+        sizes="100vw"
+        className="block h-auto w-full md:hidden"
+      />
+      {/* Desktop */}
+      <Image
+        src={frame.desktop.src}
+        alt={frame.label}
+        width={frame.desktop.width}
+        height={frame.desktop.height}
+        sizes="(max-width: 1300px) 100vw, 1300px"
+        className="hidden h-auto w-full md:block"
+      />
 
-        {/* 2. Photo, fades in once loaded */}
-        {card.bgImage && (
+      {/* Logo + arrow overlay */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-4 p-5 md:p-8">
+        <div>{frame.logo}</div>
+        <span
+          className={`flex h-[36px] w-[36px] md:h-[48px] md:w-[48px] shrink-0 items-center justify-center rounded-full backdrop-blur-md transition-colors duration-300 ${
+            light
+              ? 'border border-[#C01823]/25 bg-white/60 group-hover:bg-white/90'
+              : 'border border-white/15 bg-white/10 group-hover:bg-white/20'
+          }`}
+        >
           <Image
-            src={card.bgImage}
+            src="/asset/arrow.svg"
             alt=""
-            fill
-            sizes="(max-width: 1300px) 100vw, 1300px"
-            onLoad={() => setImgLoaded(true)}
-            onError={() => setImgLoaded(false)}
-            className={`nc-photo object-cover ${showPhoto ? 'opacity-100' : 'opacity-0'}`}
+            width={18}
+            height={18}
+            className={`object-contain transition-transform duration-300 group-hover:translate-x-[2px] group-hover:-translate-y-[2px] ${light ? 'brightness-0 opacity-75' : ''}`}
           />
-        )}
-
-        {/* 3. Overlay on the photo */}
-        {card.bgImage && (
-          <div
-            className={`absolute inset-0 transition-opacity duration-700 ${showPhoto ? 'opacity-100' : 'opacity-0'}`}
-            style={{ backgroundImage: card.imageOverlay }}
-          />
-        )}
-
-        {/* 4. Faint dot grid (gradient only) */}
-        {card.dotColor && (
-          <div
-            className={`absolute inset-0 transition-opacity duration-700 ${showPhoto ? 'opacity-0' : 'opacity-70'}`}
-            style={{
-              backgroundImage: `radial-gradient(${card.dotColor} 1px, transparent 1.2px)`,
-              backgroundSize: '22px 22px',
-              maskImage: 'radial-gradient(80% 90% at 70% 80%, #000 20%, transparent 85%)',
-              WebkitMaskImage: 'radial-gradient(80% 90% at 70% 80%, #000 20%, transparent 85%)',
-            }}
-          />
-        )}
-
-        {/* 5. Hover bloom */}
-        <div
-          className="absolute inset-0 opacity-0 transition-opacity duration-700 group-hover:opacity-100"
-          style={{ backgroundImage: card.hoverGlow }}
-        />
-
-        {/* 6. Light sweep on hover */}
-        <div className="nc-sheen pointer-events-none absolute inset-y-0 -left-1/2 w-1/2" />
-      </div>
-
-      <div className="relative flex h-full min-h-[inherit] flex-col p-5 md:p-8">
-        <div className="flex items-start justify-between gap-4">
-          {card.logo}
-          <span
-            className={`flex h-[36px] w-[36px] md:h-[48px] md:w-[48px] shrink-0 items-center justify-center rounded-full backdrop-blur-md transition-colors duration-300 ${
-              light
-                ? 'border border-[#b8862e]/30 bg-white/50 group-hover:bg-white/80'
-                : 'border border-white/15 bg-white/10 group-hover:bg-white/20'
-            }`}
-          >
-            <Image
-              src="/asset/arrow.svg"
-              alt=""
-              width={18}
-              height={18}
-              className={`object-contain transition-transform duration-300 group-hover:translate-x-[2px] group-hover:-translate-y-[2px] ${light ? 'brightness-0 opacity-75' : ''}`}
-            />
-          </span>
-        </div>
-
-        <div className="flex flex-1 flex-col items-center justify-center gap-8 md:gap-12 py-8 md:py-10">
-          <h3
-            className={`max-w-[640px] text-center text-[22px] md:text-[34px] leading-[1.3] tracking-[-0.3px] transition-colors duration-700 ${light ? 'text-[#2e2210]' : 'text-white'}`}
-            style={{
-              fontFamily: SERIF,
-              textShadow: light ? '0 1px 0 rgba(255, 255, 255, 0.6)' : '0 2px 24px rgba(0, 0, 0, 0.35)',
-            }}
-          >
-            {card.headline}
-          </h3>
-          {card.tagline}
-        </div>
+        </span>
       </div>
     </Link>
   );
@@ -225,44 +132,18 @@ const INTRO = (
 const Websites = () => (
   <section className="relative w-full pt-0 pb-[100px] px-[20px] overflow-hidden flex flex-col items-center">
     <style>{`
-      .nc-card { transition: transform 500ms cubic-bezier(.2,.7,.2,1), box-shadow 500ms ease; }
-      .nc-card:hover { transform: translateY(-4px); box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.55); }
-      .nc-card--light:hover { box-shadow: 0 24px 60px -22px rgba(170, 120, 40, 0.45); }
-      .nc-sheen {
-        background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.14) 50%, transparent 100%);
-        transform: skewX(-18deg) translateX(0);
-        opacity: 0;
-      }
-      .nc-card--light .nc-sheen {
-        background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.6) 50%, transparent 100%);
-      }
-      .nc-card:hover .nc-sheen { animation: nc-sweep 1.1s cubic-bezier(.4, 0, .2, 1) forwards; }
-      @keyframes nc-sweep {
-        0%   { transform: skewX(-18deg) translateX(0);    opacity: 0; }
-        15%  { opacity: 1; }
-        100% { transform: skewX(-18deg) translateX(350%); opacity: 0; }
-      }
-      .nc-photo {
-        transform: scale(1) translateZ(0);
-        backface-visibility: hidden;
-        will-change: transform;
-        transition:
-          opacity 700ms ease-out,
-          transform 1800ms cubic-bezier(0.22, 1, 0.36, 1);
-      }
-      .nc-card:hover .nc-photo { transform: scale(1.05) translateZ(0); }
+      .bf-frame { transition: transform 500ms cubic-bezier(.2,.7,.2,1), filter 500ms ease; }
+      .bf-frame:hover { transform: translateY(-4px); filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.18)); }
       @media (prefers-reduced-motion: reduce) {
-        .nc-card, .nc-card:hover { transform: none; transition: none; }
-        .nc-card:hover .nc-sheen { animation: none; }
-        .nc-photo, .nc-card:hover .nc-photo { transform: none; transition: opacity 700ms ease-out; }
+        .bf-frame, .bf-frame:hover { transform: none; transition: none; }
       }
     `}</style>
 
     <div className="w-full flex flex-col items-center relative z-10">
       {INTRO}
       <div className="flex w-full max-w-[1300px] flex-col gap-5">
-        {CARDS.map(card => (
-          <NetworkCardView key={card.id} card={card} />
+        {BANNER_FRAMES.map(frame => (
+          <BannerFrameView key={frame.id} frame={frame} />
         ))}
       </div>
     </div>
