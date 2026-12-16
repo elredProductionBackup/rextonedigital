@@ -31,7 +31,7 @@ const CARDS: NetworkCard[] = [
     label: 'Privé',
     href: 'https://theprive.network',
     theme: 'light',
-    bgImage: '/asset/prive-banner.webp',
+    bgImage: '/asset/prive-banner1.webp',
     background: [
       // pearl light pouring in from the top-left
       'radial-gradient(70% 85% at 0% 0%, rgba(255, 253, 246, 0.95) 0%, rgba(255, 253, 246, 0) 60%)',
