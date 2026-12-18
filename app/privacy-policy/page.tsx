@@ -92,7 +92,7 @@ const dataTable: TableRow[] = [
       "To allow other Users to assess if You would be a relevant fit for the specific Problem of the former basis your skills and other professional achievements, insofar as transacting in products and/or services is concerned.",
       "To allow Us to match a User with a specific Problem with such other Users that best match the requirements of the former.",
       "To allow Our Users to reach out to a wider user base, and to introduce other potential Users to the Platform.",
-      "To allow us to incorporate automated measures to expedite the process of matching The Network Users with complementary requirements.",
+      "To allow us to incorporate automated measures to expedite the process of matching Privé Users with complementary requirements.",
     ],
   },
   {
@@ -105,7 +105,7 @@ const dataTable: TableRow[] = [
       {
         label: "Device data:",
         text:
-          "Information We collect from the devices You use to access or operate the Platform. This includes, without limitation, information about Your device attributes and identifiers, plugins, name of Your mobile operator or ISP, SMS sent by The Network, device language, time zone, IP address, connection speed, device applications, contact list, or any information available on such device.",
+          "Information We collect from the devices You use to access or operate the Platform. This includes, without limitation, information about Your device attributes and identifiers, plugins, name of Your mobile operator or ISP, SMS sent by Privé, device language, time zone, IP address, connection speed, device applications, contact list, or any information available on such device.",
       },
     ],
     why: [
@@ -249,9 +249,9 @@ export default function PrivacyPolicyPage() {
       <Section heading="1. PRELIMINARY">
         <Clause n="1.1">
           This privacy policy (<Term>“Privacy Policy”</Term>) is issued by Rex Tone Digital Pvt. Ltd.
-          (<Term>“The Network”</Term> or <Term>“Us”</Term> or <Term>“We”</Term> or <Term>“Our”</Term>)
+          (<Term>“Privé”</Term> or <Term>“Us”</Term> or <Term>“We”</Term> or <Term>“Our”</Term>)
           and forms a legally binding agreement between You (<Term>“User”</Term> or <Term>“You”</Term>{" "}
-          or <Term>“Your”</Term>) and The Network. It applies to Your use of the Platform and Our
+          or <Term>“Your”</Term>) and Privé. It applies to Your use of the Platform and Our
           Services and governs the manner in which any data, whether true or not, from which You can be
           identified (<Term>“Personal Data”</Term>) under Applicable Laws (collectively{" "}
           <Term>“Data Protection Laws”</Term>). We understand the value of Your privacy and accordingly,
@@ -287,19 +287,19 @@ export default function PrivacyPolicyPage() {
 
       <Section heading="2. CONSENT">
         <Clause n="2.1">
-          You hereby expressly consent to providing Your Personal Data to The Network for the purposes
+          You hereby expressly consent to providing Your Personal Data to Privé for the purposes
           specified under this Privacy Policy, which is required in relation to the Services being
           rendered on the Platform by Us. You acknowledge that We shall collect Your Personal Data
           detailed under this Privacy Policy to facilitate Our Services including the transactions
-          undertaken by Users on The Network, either by ourselves or by partnering with the relevant
+          undertaken by Users on Privé, either by ourselves or by partnering with the relevant
           third-party service providers.
         </Clause>
         <Clause n="2.2">
-          Please note that The Network will only be using Your Personal Data for the purposes specified
+          Please note that Privé will only be using Your Personal Data for the purposes specified
           under this Privacy Policy in providing the Services to You.
         </Clause>
         <Clause n="2.3">
-          In order to avail any Services being provided by The Network by itself or in partnership with
+          In order to avail any Services being provided by Privé by itself or in partnership with
           other third parties, it is important that YOU READ, UNDERSTAND, ACKNOWLEDGE AND UNCONDITIONALLY
           AGREE TO BE BOUND BY THIS PRIVACY POLICY.
         </Clause>
@@ -388,7 +388,7 @@ export default function PrivacyPolicyPage() {
         <Clause n="3.13">
           You also agree that all the information furnished by You is lawful, true and correct and does
           not violate or infringe any Applicable Laws. In case of any violations, infringement, furnishing
-          of wrongful or unauthorized information, The Network shall not be liable to You or to any third
+          of wrongful or unauthorized information, Privé shall not be liable to You or to any third
           party for the same.
         </Clause>
         <Clause n="3.14">
@@ -501,8 +501,8 @@ export default function PrivacyPolicyPage() {
       <Section heading="4. PURPOSE OF COLLECTION">
         <Clause n="4.1">
           We use Your Personal Data to send You promotional emails and messages. However, We will provide
-          You the ability to opt-out of receiving such emails and messages from Us. If You opt out, The
-          Network may still send You non-promotional emails and messages, such as emails and messages about
+          You the ability to opt-out of receiving such emails and messages from Us. If You opt out, Privé
+          may still send You non-promotional emails and messages, such as emails and messages about
           the Services and Your User Account on the Platform. Unless and until You explicitly give Your
           consent to Us to do so, We will not share Your Personal Data with any other entity.
         </Clause>
@@ -510,11 +510,11 @@ export default function PrivacyPolicyPage() {
           In connection with the activities above, We may conduct profiling based on Your interactions with
           Us, Your profile information and other content You submit, and information obtained from third
           parties. In limited cases, automated processes may restrict or suspend access to the Platform, if
-          such processes detect an activity that We think poses a safety or other risk to The Network, other
+          such processes detect an activity that We think poses a safety or other risk to Privé, other
           Users, or third parties.
         </Clause>
         <Clause n="4.3">
-          Notwithstanding anything contained herein, The Network may, in compliance with Applicable Laws in
+          Notwithstanding anything contained herein, Privé may, in compliance with Applicable Laws in
           India, process Your Personal Data without obtaining Your consent in the event:
         </Clause>
         <div className="pl-[24px] md:pl-[30px]">
@@ -586,7 +586,7 @@ export default function PrivacyPolicyPage() {
           Account details with anyone.
         </Clause>
         <Clause n="6.3">
-          The security controls and practices implemented by The Network to protect Your Personal Data
+          The security controls and practices implemented by Privé to protect Your Personal Data
           under this Privacy Policy shall be in accordance with the reasonable security practices and
           procedures under Section 43A of the Information Technology Act, 2000.
         </Clause>
@@ -668,7 +668,7 @@ export default function PrivacyPolicyPage() {
         </Clause>
         <Clause n="8.2">
           The Personal Data collected by Us would be stored and/or processed on servers located in India,
-          and such storage shall be in compliance with the Data Protection Laws. The Network will also be
+          and such storage shall be in compliance with the Data Protection Laws. Privé will also be
           entitled to use third-party service providers such as MongoDB to store Your Personal Data. The
           storage location(s) are chosen to operate efficiently, improve performance, and reduce probability
           of errors while protecting Your Personal Data in the event of an outage or other problems.
@@ -718,7 +718,7 @@ export default function PrivacyPolicyPage() {
         <div className="pl-[24px] md:pl-[30px]">
           <Lettered
             items={[
-              "The Network’s Information Technology department is responsible for deleting or destroying electronic records. This includes ensuring that the Personal Data and other information is permanently removed from Our servers;",
+              "Privé’s Information Technology department is responsible for deleting or destroying electronic records. This includes ensuring that the Personal Data and other information is permanently removed from Our servers;",
               "No Personal Data and other information that is currently involved in, or has open investigations, audits, or litigation pending shall be destroyed or otherwise discarded;",
               "When retention requirements have been met, Personal Data and other information shall be immediately destroyed;",
               "The authorized method of destruction for non-electronic Personal Data and other information is shredding.",
@@ -783,7 +783,7 @@ export default function PrivacyPolicyPage() {
                   withdrawconsent@rextonedigital.com
                 </LegalLink>
               </>,
-              "In case You do not provide Your consent or later withdraw Your consent, We request You not to access the Platform and use the Services and We also reserve the right to not provide You any particular Service or functionality on the Platform. In such a scenario, The Network may delete Your Personal Data or other information it had earlier collected and stored, or de-identify it so that it is anonymous and not attributable to You.",
+              "In case You do not provide Your consent or later withdraw Your consent, We request You not to access the Platform and use the Services and We also reserve the right to not provide You any particular Service or functionality on the Platform. In such a scenario, Privé may delete Your Personal Data or other information it had earlier collected and stored, or de-identify it so that it is anonymous and not attributable to You.",
             ]}
           />
         </div>

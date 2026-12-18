@@ -24,7 +24,7 @@ export default function TermsOfUsePage() {
           here), Community Guidelines (available here), and other policies (<Term>“Platform &amp; Network
           Policies”</Term>) available on Privacy policy (our <Term>“Platform &amp; Network”</Term>) form a
           legally binding agreement between You (<Term>“User”</Term> or <Term>“Member”</Term> or{" "}
-          <Term>“You”</Term> or <Term>“Your”</Term>) and Rex Tone Digital Pvt Ltd. (<Term>“The Network”</Term>{" "}
+          <Term>“You”</Term> or <Term>“Your”</Term>) and Rex Tone Digital Pvt Ltd. (<Term>“Privé”</Term>{" "}
           or <Term>“Company”</Term> or <Term>“Us”</Term> or <Term>“We”</Term> or <Term>“Our”</Term>). They
           apply to Your use of the Platform &amp; Network and for availing any Services from Us.
         </Clause>
@@ -74,7 +74,7 @@ export default function TermsOfUsePage() {
           where Users or members can collaborate and network.
         </Clause>
         <Clause n="2.2">
-          The Network may introduce other functionalities and features on its Platform &amp; The Network, from
+          Privé may introduce other functionalities and features on its Platform &amp; Privé, from
           time to time, which shall be deemed to be covered under these Terms of Use, in addition to any
           specific terms provided separately.
         </Clause>
@@ -83,7 +83,7 @@ export default function TermsOfUsePage() {
           Users or members in connection with any proposed transaction that such Users or members want to
           engage in. We may, at our sole discretion, provide additional support services to the Users or
           members such as payment processing, logistics and delivery support to help them transact seamlessly
-          on the Platform &amp; The Network. It is hereby clarified that The Network merely introduces the
+          on the Platform &amp; Privé. It is hereby clarified that Privé merely introduces the
           Users or members to such Service Providers on the Platform &amp; Network and is not actively involved
           in any aspect of the payment or delivery process that the User or members may be engaging with.
         </Clause>
@@ -91,18 +91,18 @@ export default function TermsOfUsePage() {
           Users or members remain solely liable and responsible for the effective delivery of goods and
           services to other transacting Users or members on the Platform &amp; Network, for aspects including
           delivery timelines for goods and services, terms of payment, warranties and support services related
-          to the goods and services. At no point would The Network hold any right, title, or interest over any
+          to the goods and services. At no point would Privé hold any right, title, or interest over any
           such good or service for which Users or members are transacting on the Platform &amp; Network. Users
-          &amp; members on the Platform &amp; Network are not agents, contractors, or partners of The Network
+          &amp; members on the Platform &amp; Network are not agents, contractors, or partners of Privé
           or any of Our affiliates, licensors, associates, or group companies. Users or members do not have
-          the authority to bind or represent The Network vis-à-vis the transactions undertaken by them on the
+          the authority to bind or represent Privé vis-à-vis the transactions undertaken by them on the
           Platform &amp; Network.
         </Clause>
         <Clause n="2.5">
           The Platform &amp; Network merely intends to provide a medium for Users or members to reach,
-          interact, collaborate and transact with a wider user or members base. The Network does not control
+          interact, collaborate and transact with a wider user or members base. Privé does not control
           and would not be responsible for any professional service listings/information, messages sent
-          between Users or members, e-mails sent from outside The Network&apos;s domain, or any other means of
+          between Users or members, e-mails sent from outside Privé&apos;s domain, or any other means of
           electronic communication, whether undertaken through the Platform &amp; Network or via other
           websites.
         </Clause>
@@ -137,7 +137,7 @@ export default function TermsOfUsePage() {
           You can register with Us by agreeing to these Terms of Use and by providing Us with accurate and
           complete information that We seek at the time of registration, which may, at our sole discretion,
           include one or all of the following particulars – (a) Your mobile number; (b) first name; (c) last
-          name; and (d) email-ID. You are also asked to choose a username for your The Network account, after
+          name; and (d) email-ID. You are also asked to choose a username for your Privé account, after
           which a one-time password (<Term>“OTP”</Term>) is sent to confirm your e-mail ID.
         </Clause>
         <Clause n="4.2">
@@ -180,7 +180,7 @@ export default function TermsOfUsePage() {
         </Clause>
         <Clause n="4.7">
           We shall provide You access to the Platform &amp; Network, information provided by other Users or
-          members, and standard support for the Services, which would be limited to The Network&apos;s role as
+          members, and standard support for the Services, which would be limited to Privé&apos;s role as
           an intermediary involved in the facilitation of Services to its Users or members on a
           principal-to-principal basis.
         </Clause>
@@ -198,7 +198,7 @@ export default function TermsOfUsePage() {
         </Clause>
       </Section>
 
-      <Section heading="5. CREATING A LEAD: INTERACTING WITH THE PLATFORM & NETWORK AS A SELLER">
+      <Section heading="5. CREATING A LEAD/OFFER: INTERACTING WITH THE PLATFORM & NETWORK AS A SELLER">
         <SubHeading>5.1 Background:</SubHeading>
         <div className="pl-[16px] md:pl-[20px] flex flex-col gap-[14px]">
           <p>
@@ -231,15 +231,15 @@ export default function TermsOfUsePage() {
             variant="alpha"
             items={[
               "The relationship between the Platform/Network and You is strictly limited to the extent it has been delimited in these Terms of Use, and accordingly, You agree and acknowledge that You would be the seller on record for all goods and services sold by You on Our Platform & Network.",
-              "The responsibility to comply with the relevant legal compliances including all aspects of a transaction such as purchases, returns, fraudulent transactions, required legal disclosures, and other requirements would be met and complied with solely by You in Your capacity as a seller of such goods and service. You also acknowledge Your sole responsibility for determining, collecting, and remitting all applicable taxes, duties, fees, surcharges, and other additional charges that may accrue from the sale of any good on The Network.",
-              "You warrant that (a) the goods and services sold by You on The Network will remain true to their description and would not violate any of the Applicable Laws that regulate the sale and purchase transactions in the concerned goods/services, and (b) You will be responsible for any breach of the Platform & Network Policies or other Applicable Laws by Your affiliates, agents or sub-contractors.",
-              "You agree to undertake all reasonable precautions in the handling of goods for the purpose of their timely delivery and/or returns, and also affirm to ensure that Your affiliates, agents or sub-contractors also employ similar precautionary measures for the timely fulfilment of all orders facilitated via The Network.",
-              "You hereby acknowledge that while facilitating the Services under these Terms of Use, You may get access to certain end-customer information and documents that may also qualify as personal data of the concerned User(s) or members. You hereby undertake to not only refrain from tampering, altering or manipulating the information contained in such documents in any form, but also ensure that the details provided in such documents are complete, up-to-date and reflect the buyer's true and accurate information, if such information is needed to finalize the transaction undertaken on The Network.",
-              "You undertake to ensure compliance with all the Applicable Laws that prescribe specific obligations concerning the sale of some specified goods. For instance, You must (a) not sell cigarettes and tobacco goods on The Network to minors, (b) sell medicines only if You have the requisite license under the Drugs and Cosmetics Act, 1940 and if You comply with the ancillary obligations levied on licensees under the Rules framed thereunder, (c) not sell surgical dressings, sutures and other medical devices in the absence of a registration certificate procured from the designated state licensing authority, (d) refrain from selling beauty and wellness goods of Indian-origin unless they have been manufactured by a licensed manufacturer and packaged as per the Cosmetic Rules, 2020, and (e) not sell/offer to sell goods such as antiques, art treasures, firecrackers and related explosives, food products or agricultural produce in violation of Applicable Laws, etc.",
+              "The responsibility to comply with the relevant legal compliances including all aspects of a transaction such as purchases, returns, fraudulent transactions, required legal disclosures, and other requirements would be met and complied with solely by You in Your capacity as a seller of such goods and service. You also acknowledge Your sole responsibility for determining, collecting, and remitting all applicable taxes, duties, fees, surcharges, and other additional charges that may accrue from the sale of any good on Privé.",
+              "You warrant that (a) the goods and services sold by You on Privé will remain true to their description and would not violate any of the Applicable Laws that regulate the sale and purchase transactions in the concerned goods/services, and (b) You will be responsible for any breach of the Platform & Network Policies or other Applicable Laws by Your affiliates, agents or sub-contractors.",
+              "You agree to undertake all reasonable precautions in the handling of goods for the purpose of their timely delivery and/or returns, and also affirm to ensure that Your affiliates, agents or sub-contractors also employ similar precautionary measures for the timely fulfilment of all orders facilitated via Privé.",
+              "You hereby acknowledge that while facilitating the Services under these Terms of Use, You may get access to certain end-customer information and documents that may also qualify as personal data of the concerned User(s) or members. You hereby undertake to not only refrain from tampering, altering or manipulating the information contained in such documents in any form, but also ensure that the details provided in such documents are complete, up-to-date and reflect the buyer's true and accurate information, if such information is needed to finalize the transaction undertaken on Privé.",
+              "You undertake to ensure compliance with all the Applicable Laws that prescribe specific obligations concerning the sale of some specified goods. For instance, You must (a) not sell cigarettes and tobacco goods on Privé to minors, (b) sell medicines only if You have the requisite license under the Drugs and Cosmetics Act, 1940 and if You comply with the ancillary obligations levied on licensees under the Rules framed thereunder, (c) not sell surgical dressings, sutures and other medical devices in the absence of a registration certificate procured from the designated state licensing authority, (d) refrain from selling beauty and wellness goods of Indian-origin unless they have been manufactured by a licensed manufacturer and packaged as per the Cosmetic Rules, 2020, and (e) not sell/offer to sell goods such as antiques, art treasures, firecrackers and related explosives, food products or agricultural produce in violation of Applicable Laws, etc.",
               "You must also refrain from undertaking sale and purchase transactions in goods that are expressly barred by the provisions of any Applicable Laws, such as (a) cannabis, opium and other narcotic drugs, (b) e-cigarettes, and (c) weapons such as guns, artillery and hand-grenades etc., or any such goods or service under Applicable Law.",
-              "You shall ensure that (a) the goods sought to be sold by You on the Platform & Network do not infringe upon the intellectual property, trade secret, or any other proprietary or publicity rights of third parties, (b) the ‘Leads’/Offers for the goods do not exaggerate the latter's attributes to mislead the consumers, and (c) the ‘Leads’/Offers remain true to the actual nature, appearance, quality, and condition of the good(s) sought to be sold via The Network.",
+              "You shall ensure that (a) the goods sought to be sold by You on the Platform & Network do not infringe upon the intellectual property, trade secret, or any other proprietary or publicity rights of third parties, (b) the ‘Leads’/Offers for the goods do not exaggerate the latter's attributes to mislead the consumers, and (c) the ‘Leads’/Offers remain true to the actual nature, appearance, quality, and condition of the good(s) sought to be sold via Privé.",
               "You are obligated under Applicable Laws to (a) appoint a grievance officer to address consumer grievances, (b) ensure that the grievance officer acknowledges the receipt of a consumer complaint within 48 (forty-eight) hours and redresses the complaint within 1 (one) month from the date of receipt of the complaint, and (c) share all the relevant particulars with Us concerning Your address, customer care number, price break-up including taxes and other charges levied on the goods/services, details pertaining to the goods/services offered including their country of origin, and other pertinent details concerning delivery, shipment, and terms of exchange and refunds, inter alia.",
-              "You agree and acknowledge that The Network is merely a technology Platform & Network helping You connect with a wider user or members base and is not a party to the transactions facilitated via the Platform & Network as a buyer or a seller. Accordingly, The Network will not be responsible either to You or any other transacting party with respect to any default, deficiency, delay, fraudulent, or misrepresentative act that is committed by You or Your transacting party with respect to any transaction on the Platform & Network.",
+              "You agree and acknowledge that Privé is merely a technology Platform & Network helping You connect with a wider user or members base and is not a party to the transactions facilitated via the Platform & Network as a buyer or a seller. Accordingly, Privé will not be responsible either to You or any other transacting party with respect to any default, deficiency, delay, fraudulent, or misrepresentative act that is committed by You or Your transacting party with respect to any transaction on the Platform & Network.",
               "You agree to operate on the Platform & Network in compliance with Applicable Laws, transact with respect to only such goods that are permitted under Applicable Laws, and provide relevant disclosures and information to Your transacting Users or members based on the nature of good.",
             ]}
           />
@@ -250,8 +250,8 @@ export default function TermsOfUsePage() {
           <LegalList
             variant="alpha"
             items={[
-              "Users or members intending to offer professional services on The Network must undertake to comply with the Applicable Laws that prescribe a code of conduct and other due diligence obligations on the professional service provider, that may include restrictions/prohibitions on: (a) sub-commissioning their work, (b) soliciting and advertising their professional services or clients, (c) accepting gifts and other inducements, (d) accepting a fee based on the percentage of profits, (e) engaging in part-time work without the prior approval from the relevant authorities. Additionally, Users or members are prohibited from misrepresenting their skills, services or professional achievements to induce or procure prospective clients and offering telemedicine services via text, video, audio or any other functionalities offered on the Platform & Network, etc.",
-              "You agree and acknowledge that The Network is merely a technology Platform & Network helping You connect with a wider user or members base and is not a party to the service transactions facilitated via the Platform & Network as a buyer of a seller. Accordingly, The Network will not be responsible either to You or any other transacting party with respect to any default, deficiency, delay, fraudulent, or misrepresentative act that is committed by You or Your transacting party with respect to any professional service transaction undertaken via the Platform & Network.",
+              "Users or members intending to offer professional services on Privé must undertake to comply with the Applicable Laws that prescribe a code of conduct and other due diligence obligations on the professional service provider, that may include restrictions/prohibitions on: (a) sub-commissioning their work, (b) soliciting and advertising their professional services or clients, (c) accepting gifts and other inducements, (d) accepting a fee based on the percentage of profits, (e) engaging in part-time work without the prior approval from the relevant authorities. Additionally, Users or members are prohibited from misrepresenting their skills, services or professional achievements to induce or procure prospective clients and offering telemedicine services via text, video, audio or any other functionalities offered on the Platform & Network, etc.",
+              "You agree and acknowledge that Privé is merely a technology Platform & Network helping You connect with a wider user or members base and is not a party to the service transactions facilitated via the Platform & Network as a buyer of a seller. Accordingly, Privé will not be responsible either to You or any other transacting party with respect to any default, deficiency, delay, fraudulent, or misrepresentative act that is committed by You or Your transacting party with respect to any professional service transaction undertaken via the Platform & Network.",
               "You agree to operate on the Platform & Network in compliance with Applicable Laws, transact with respect to only such services that are permitted under Applicable Laws, and provide relevant disclosures and information to Your transacting Users or members based on the nature of service.",
             ]}
           />
@@ -313,7 +313,7 @@ export default function TermsOfUsePage() {
           relevant Users or members undergoing the transaction.
         </Clause>
         <Clause n="8.2">
-          Your relationship with The Network is on a principal-to-principal basis and You hereby acknowledge
+          Your relationship with Privé is on a principal-to-principal basis and You hereby acknowledge
           vide the acceptance of the Platform &amp; Network Policies that We do not have control over the goods
           and services listed by Users or members on the Platform &amp; Network. Further, You specifically
           authorise the relevant Service Providers to process, facilitate, and remit payments, and the Platform
@@ -324,8 +324,8 @@ export default function TermsOfUsePage() {
           We may, at our sole discretion, charge a certain platform &amp; Network fee from the Users or members
           for availing the Services on the Platform &amp; Network. Such fee shall solely be for the utilisation
           of Our technology services on the Platform &amp; Network by a User or members. The User or member
-          acknowledges and agrees that payment of a platform &amp; Network fee to The Network does not, in any
-          way, suggest that The Network is providing any good or service on the Platform &amp; Network to the
+          acknowledges and agrees that payment of a platform &amp; Network fee to Privé does not, in any
+          way, suggest that Privé is providing any good or service on the Platform &amp; Network to the
           Users or member. We shall not be liable for defaults, delays, or deficiency by the Service Providers
           assisting the Users or members to make payments to one another.
         </Clause>
@@ -422,14 +422,14 @@ export default function TermsOfUsePage() {
           rights (<Term>“Intellectual Property Rights”</Term>) in all software underlying our Services and all
           materials published by Us on the Platform &amp; Network, including but not limited to software,
           advertisements, written content, photographs, graphics, images, illustrations, logos, audio or video
-          clippings, and marks including the wordmark “The Network” (<Term>“The Network Content”</Term>),
+          clippings, and marks including the wordmark “Privé” (<Term>“Privé Content”</Term>),
           whether registered or unregistered, are owned by the Company, its service providers, affiliates,
           licensors, associates, and group companies.
         </Clause>
         <Clause n="10.2">
           You shall not modify, publish, transmit, participate in the transfer or sale of, reproduce, create
-          derivative works of, distribute, publicly perform, publicly display, or in any way exploit the The
-          Network Content on the Platform &amp; Network either in whole or in part without Our express written
+          derivative works of, distribute, publicly perform, publicly display, or in any way exploit the Privé
+          Content on the Platform &amp; Network either in whole or in part without Our express written
           license. However, You may request permission to use any of our Intellectual Property Rights by writing
           to <LegalLink href="mailto:feedback@rextonedigital.com">feedback@rextonedigital.com</LegalLink>
         </Clause>
@@ -455,7 +455,7 @@ export default function TermsOfUsePage() {
         </Clause>
         <Clause n="10.5">
           You may terminate this license by either removing the specific User Content from the Platform &amp;
-          Network or by closing Your The Network account, except to the extent of Your sharing it with other
+          Network or by closing Your Privé account, except to the extent of Your sharing it with other
           Users or members and non-users or non members on the Platform &amp; Network whilst making use of the
           Services offered by Us. We would not be liable for any claims of infringement if the third parties with
           which the respective User Content was shared subsequently copy, store, or re-share it on the Platform
@@ -471,7 +471,7 @@ export default function TermsOfUsePage() {
           take down such User Content in accordance with Applicable Laws. Despite Our steadfast compliance with
           the obligations imposed on Us under the Applicable Laws, We may not always prevent such misuse of Our
           Services, and You hereby affirm that We would not be held responsible for any such misuse or any other
-          deficiency vis-à-vis any User Content hosted on The Network.
+          deficiency vis-à-vis any User Content hosted on Privé.
         </Clause>
         <Clause n="10.7">
           If any User Content includes personal data, its processing by Us would be subject to Our Privacy
@@ -480,7 +480,7 @@ export default function TermsOfUsePage() {
           any User Content, and also retain the right to remove any User Content that has been uploaded or shared
           on the Platform &amp; Network in violation of any of the Applicable Laws or Platform &amp; Network
           Policies, without providing any notice to You. Your engagement with User Content posted by others on
-          the Platform &amp; Network, whilst availing The Network&apos;s Services or otherwise, would be at Your
+          the Platform &amp; Network, whilst availing Privé&apos;s Services or otherwise, would be at Your
           own risk.
         </Clause>
         <Clause n="10.8">
@@ -488,7 +488,7 @@ export default function TermsOfUsePage() {
           limited functionality of viewing Profiles of the users or members. In such instances, We will honour
           Your choices in terms of who is able to view, access, or interact with Your User Content, subject to Us
           having incorporated the requisite features on the Platform &amp; Network to address these requests from
-          You. Incidental matters concerning the visibility of Your The Network account and User Content to
+          You. Incidental matters concerning the visibility of Your Privé account and User Content to
           non-users and non members and other platforms would also be addressed by Us basis the features
           incorporated in Our Platform&apos;s UI/UX.
         </Clause>
@@ -500,7 +500,7 @@ export default function TermsOfUsePage() {
           available” basis without any warranty to You, including but not limited to merchantability or fitness
           for a particular purpose. We do not warrant that the Services will be error-free or risk-free and we do
           not assume responsibility for the accuracy of any information on the Platform &amp; Network. In
-          addition, The Network would not be responsible for the offering, performance, or procurement of
+          addition, Privé would not be responsible for the offering, performance, or procurement of
           services offered by Users or members on the Platform &amp; Network, and no Content posted on the
           Platform &amp; Network is to be treated as an endorsement of any such service. Users or members
           offering such services warrant that they would ensure compliance with the Applicable Laws and provide
@@ -508,11 +508,11 @@ export default function TermsOfUsePage() {
         </Clause>
         <Clause n="11.2">
           <Term>Liability for lost business opportunity, spurious goods et al:</Term> To the fullest extent
-          permitted by law, The Network along with its affiliates, partners, licensors, associates, and group
+          permitted by law, Privé along with its affiliates, partners, licensors, associates, and group
           companies disclaim all liability concerning lost profits or lost business opportunities. Further, owing
           to Our role as an intermediary that simply facilitates transactions in goods and services among Users
           or members on Our Platform &amp; Network, We would not be liable for the fulfilment of any orders or
-          any acts or omissions of service professionals registered on The Network. We also specifically disclaim
+          any acts or omissions of service professionals registered on Privé. We also specifically disclaim
           liability concerning any illegal, infringing, duplicate, counterfeit, expired, or spurious goods
           purchased by the buyer from the seller, notwithstanding anything to the contrary specified by the
           latter on the Platform &amp; Network.
@@ -584,8 +584,7 @@ export default function TermsOfUsePage() {
         <Clause n="12.5">
           Any content exchanged between Users or members is neither attributable to Us nor does it represent Our
           opinion. We cannot be held liable for any third-party and User Content. We disclaim all responsibility
-          for any and all content as well as the nature of such content exchanged between Users or members on The
-          Network.
+          for any and all content as well as the nature of such content exchanged between Users or members on Privé.
         </Clause>
         <Clause n="12.6">
           You acknowledge and agree that We have made the Platform &amp; Network available to You and entered
